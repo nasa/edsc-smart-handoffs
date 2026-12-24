@@ -3,7 +3,7 @@ module.exports = {
     [
       '@babel/preset-env', {
         targets: {
-          node: '24',
+          node: '26',
           esmodules: true
         }
       }
